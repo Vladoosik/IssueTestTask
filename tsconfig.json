@@ -1,0 +1,16 @@
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "types": ["jest"],
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@icons/*": ["./assets/icons/*"],
+      "@images/*": ["./assets/images/*"],
+      "@animations/*": ["./assets/animations/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx", "src/types/svg.d.ts"],
+  "exclude": ["**/node_modules", "**/Pods"]
+}

@@ -1,0 +1,17 @@
+export const Colors = {
+  transparent: 'transparent',
+  gray60: '#F6F6F6',
+  gray40: "#EAEAEA",
+  white: '#ffffff',
+  purple60: '#5850EC',
+  green80: '#29AD2C',
+  green100: "#267B37",
+  green12: "rgba(50, 157, 71, 0.12)",
+  dark80: "#6F6F6F",
+  dark30: "#919191",
+  dark100: "#313131",
+  orange100: "#B84100",
+  orange8: "rgba(243, 86, 0, 0.08)",
+  borderGray: '#D1D5DB',
+  error: '#FF2929',
+}
